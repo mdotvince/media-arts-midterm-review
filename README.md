@@ -1,43 +1,60 @@
-# 应用型高校媒体艺术专业本科论文与毕业设计审阅（中国大陆地区 · 中期审阅 · 非结果性考核）
+# 中国大陆应用型高校媒体艺术本科论文与毕业设计中期审阅（测试版 · 非结果性考核）
 
-**作者**　mdotvince
+**简体中文** · [English](README.en.md)　｜　**版本** [v0.1.0-beta.1](https://github.com/mdotvince/media-arts-midterm-review/releases/tag/v0.1.0-beta.1)　｜　**作者** `mdotvince`
 
-主要适用于中国大陆地区应用型高校媒体艺术专业本科论文与毕业设计的中期审阅，供非结果性考核使用。审阅以形成性反馈为主，帮助学生在定稿前发现问题、保留有效的创作选择并明确修改方向。不用于评定成绩、判定通过与否、认定答辩资格或作出学位授予决定。
+[**下载中文 Skill**](https://github.com/mdotvince/media-arts-midterm-review/releases/download/v0.1.0-beta.1/media-arts-midterm-zh-v0.1.0-beta.1.zip)　·　[**Download English Skill**](https://github.com/mdotvince/media-arts-midterm-review/releases/download/v0.1.0-beta.1/media-arts-midterm-en-v0.1.0-beta.1.zip)　·　[完整项目 ZIP](https://github.com/mdotvince/media-arts-midterm-review/archive/refs/tags/v0.1.0-beta.1.zip)　·　[版本说明](https://github.com/mdotvince/media-arts-midterm-review/releases/tag/v0.1.0-beta.1)
 
-[中文审阅指南](review.zh-CN.md) · [English review guide](review.en.md)
+这套中英文指南主要供中国大陆应用型高校的媒体艺术专业教师使用。中期审阅时，把论文和当前作品放在一起看，判断哪些内容已经做出来、哪些结论有证据、哪些还只是计划。反馈应当告诉学生，原有设计中什么值得保留，下一稿具体改在哪里。
 
-## 使用方法
+**使用边界**　用于形成性反馈。不评定成绩，不判断通过与否，也不决定答辩资格或学位授予。
 
-提供经授权的论文稿、能体现当前进度的作品材料，以及适用的任务书或院校规范。可以审阅整篇论文，也可以只核对某段论证、某张图表或某条旧批注。复审时提供前一稿和原意见，便于确认哪些问题已经解决。
+## 一条批注怎么写
 
-两份指南均可独立阅读。如使用支持 `SKILL.md` 的工具，可选择一种语言，把对应文件复制到独立目录，命名为 `SKILL.md`。中文目录名为 `media-arts-midterm-zh`，英文目录名为 `media-arts-midterm-en`。指南已包含完整审阅说明，无须下载其他文件。
+![虚构示例。摘要说新界面显著缩短了寻路时间，第 4 章却写明尚未测试。旁批用箭头指向原句，建议先写已完成的交互功能。](examples/annotation.zh.png)
 
-> 请审阅这份本科论文中期稿和当前作品。先说明创作中值得保留的处理，再逐处指出影响理解、证据或表达的问题。区分需要修改、需要核实和可以选改的内容，标明位置并给出尽量不改变原意的改法。不要评分。
+上图是虚构案例。路线选择和楼层切换已经能操作，值得保留。没有计时记录时，摘要可以先写成“本项目完成了展馆导览交互原型，支持路线选择和楼层切换”。等测试完成，再根据实际数据讨论寻路用时。
 
-## 适用范围和隐私
+[查看本例的修改意见、复审过程和另外两组练习](examples/review.zh-CN.md) · [English examples](examples/review.en.md)
 
-- 检查创意、艺术表现、研究脉络、创作流程、中英文表述、引文、数据、格式、地图及政策用语。学校有具体要求时，以当前适用的正式文件为准。
-- 逐项交代能核实到什么程度。不能读取的作品、无法查阅的原文或尚未提供的数据，应当明确标出。
-- 只公开指南和虚构示例。请勿在公开仓库、议题或合并请求中提交学生稿件、院校内部文件、真实批注、账号信息或未公开作品。
+## 阅读或安装
+
+| 语言 | 在线阅读 | 独立下载 | 解压后保留的目录 |
+| --- | --- | --- | --- |
+| 简体中文 | [中文审阅指南](review.zh-CN.md) | [中文 ZIP](https://github.com/mdotvince/media-arts-midterm-review/releases/download/v0.1.0-beta.1/media-arts-midterm-zh-v0.1.0-beta.1.zip) | `media-arts-midterm-zh` |
+| English | [English review guide](review.en.md) | [English ZIP](https://github.com/mdotvince/media-arts-midterm-review/releases/download/v0.1.0-beta.1/media-arts-midterm-en-v0.1.0-beta.1.zip) | `media-arts-midterm-en` |
+
+直接阅读时，打开相应指南即可。使用支持 `SKILL.md` 的工具时，任选一种语言，将压缩包解压后得到的整个目录放入该工具的技能目录。每个目录已经包含 `SKILL.md`，不需要改名。下载完整项目的用户可从 [skills](skills/) 中取出相应目录。
+
+这套技能提供审阅方法和交付要求。能否查看视频、查找原始文献、生成带批注的 PDF，取决于使用环境。未核实的内容要明确列出。
+
+## 怎样开始一次审阅
+
+准备经授权的论文稿、能说明当前进度的作品或过程材料，以及适用的任务书、开题计划和院校规范。复审时另附前一稿和原意见。材料不全时，可以先限定检查范围。
+
+| 任务 | 可直接使用的指令 |
+| --- | --- |
+| 整篇初审 | 请把论文和当前作品对照审阅。先指出值得保留的设计，再按页码和段落写清哪里需要改、为什么、怎样改。把必须修改、需要核实和可以选改的内容分开，不要评分。 |
+| 专项核查 | 只核对摘要、图 4 和第 4 章之间的进度与数据。把已经完成的功能和准备开展的测试分开写。 |
+| 批注释疑 | 请结合原文和对应画面解释第 3 条批注。具体指出哪句话容易引起误解。如果原意见不准确，请直接改正。 |
+| 修改稿复审 | 沿用原问题编号，检查正文、图表、作品和结论是否同步更新。已解决的问题不用再提，只列未解决、改错和新增的问题。 |
+
+## 审阅哪些内容
+
+- **论文与作品**　核对创意、艺术表现、研究脉络和创作流程。用图号、画面、操作步骤或时间码说明判断依据，尊重作者的创作意图。
+- **论证与数据**　从摘要和结论追到正文，逐处核对引文、原始记录、统计口径和计算结果。区分设计意图、实际实现与受众反应。
+- **文字与规范**　检查中英文、图表、参考文献和版式。依据现行院校要求，逐项检查相关称谓、史实、地图及政策表述。
+- **改稿与复核**　针对学生写清位置、原因和可执行的改法。教师内部记录与给学生的意见分别保存。
+
+有正文且工具支持时，每人准备两份可直接转发的文件。**批注稿**在原文高亮问题，并在页边用箭头和编号定位。**中期修改建议**逐条写清改法，与批注页码及编号对应。匿名审阅可用稿号代替姓名。
+
+## 隐私与反馈
+
+只使用经授权的材料。请勿把学生论文、真实批注、未公开作品、院校内部文件或个人信息提交到公开仓库、议题或合并请求。反馈问题时，请用虚构片段说明预期和实际结果。
 
 ---
 
-## Formative Midterm Review of Undergraduate Theses and Graduation Projects in Media Arts at Application-Oriented Universities in Mainland China (Non-Summative Assessment)
+## Formative Midterm Review of Undergraduate Media Arts Theses and Graduation Projects (Beta)
 
-**Author**  mdotvince
+For application-oriented universities in mainland China. These bilingual guides support formative, non-summative feedback on a draft and the work in progress. They do not determine grades, defense eligibility or degree awards.
 
-Designed primarily for formative, non-summative midterm review of undergraduate theses and graduation projects in Media Arts at application-oriented universities in mainland China. The review helps students identify problems, preserve effective creative choices and plan revisions before submission. It does not assign grades, determine pass or fail, establish eligibility for a defense or decide degree awards.
-
-### How to use the guides
-
-Provide an authorized draft, work in progress and the relevant brief or institutional requirements. Request a full review, a focused check or clarification of an earlier annotation. For a revision, include the earlier feedback and draft so resolved issues can be closed.
-
-Each guide stands alone. For a tool that supports `SKILL.md`, choose a language and copy the corresponding guide into its own directory as `SKILL.md`. Use `media-arts-midterm-en` for English or `media-arts-midterm-zh` for Chinese. No companion files are required.
-
-> Review this undergraduate midterm draft and the work in progress. Identify a creative choice worth preserving. Locate each issue in the argument, evidence or presentation. Distinguish corrections, open questions and optional improvements. Suggest the smallest useful change and do not assign a grade.
-
-### Scope and privacy
-
-- Review creativity, artistic choices, research development, production, language, citations, data, formatting, maps and policy wording. Follow the institution's applicable documents.
-- State what could actually be checked. Flag inaccessible work, unavailable publications and missing evidence.
-- Keep student work, internal documents, real annotations, account details and unpublished material out of public repositories, issues and pull requests. Use fictional examples.
+[English documentation](README.en.md) · [Review guide](review.en.md) · [Download the English skill](https://github.com/mdotvince/media-arts-midterm-review/releases/download/v0.1.0-beta.1/media-arts-midterm-en-v0.1.0-beta.1.zip) · [Worked examples](examples/review.en.md)
